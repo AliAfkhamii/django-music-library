@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyCharm
+.idea/
+.vscode/
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Django
+*.log
+*.sqlite3
+/media/
+/static_collected/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+
+
+*design*
